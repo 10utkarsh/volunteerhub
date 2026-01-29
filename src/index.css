@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: #f3f6fb;
+  font-family: Arial, sans-serif;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+.input {
+  @apply w-full rounded-lg border border-gray-300 px-4 py-2 text-sm
+         focus:outline-none focus:ring-2 focus:ring-purple-500
+         focus:border-purple-500 transition;
+}
